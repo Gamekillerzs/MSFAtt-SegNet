@@ -186,15 +186,3 @@ The manuscript also reports a mean absolute cup-to-disc ratio estimation error o
 ```
 
 Add your dataset separately according to its licence and access terms; it is not included in this repository.
-
-## Citation
-
-If you use this work, please cite the associated manuscript:
-
-> Tanishq Soni, Sheifali Gupta, Mudassir Khan, Abdulatif Alabdultif, Sapna Juneja, Deepali Gupta, and Aniruddha Deka. **MSFAtt-SegNet: A Multi-Scale Feature Extraction and Attention-Based SegNet Model for Optic Disc and Cup Segmentation.** *Computer Modeling in Engineering & Sciences*, 2026. DOI: `10.32604/cmes.2026.000000`.
-
-The DOI shown above is the placeholder DOI present in the supplied manuscript file. Replace it with the final DOI once one is assigned.
-
-## License
-
-No software license is specified in the supplied notebook. Add a `LICENSE` file before distributing the code if you intend to grant reuse permissions. The manuscript states that the paper is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence; that statement should not automatically be treated as the software-code licence.
